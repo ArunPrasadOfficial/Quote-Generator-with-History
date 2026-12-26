@@ -1,0 +1,21 @@
+:root{--bg:#e8f1ef;--card:#ffffff;--ink:#10302c;--muted:#4d6a65;--accent:#0f6b5c;--line:#c6dbd6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Iowan Old Style",serif}
+main{max-width:680px;margin:0 auto;padding:40px 18px 64px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;margin:0 0 6px}
+h2{font-size:1.2rem;margin:32px 0 12px}
+.sub,.muted{color:var(--muted)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:22px}
+label{display:block;font-weight:600;margin:10px 0 4px}
+input[type=text],input[type=url],textarea{width:100%;padding:11px 12px;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px}
+textarea{resize:vertical}
+button{font:inherit;font-weight:600;background:var(--accent);color:var(--card);border:0;border-radius:8px;padding:10px 20px;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.error{background:#fde8e6;color:#8f1d13;border-radius:8px;padding:10px 14px;margin:14px 0}
+.error:empty{display:none}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+p,strong,h3,li,blockquote{overflow-wrap:anywhere}
+blockquote{margin:0;font-size:clamp(1.4rem,4vw,2rem);line-height:1.35}
+#history{padding:0;list-style:none}
+#history li{border-bottom:1px solid var(--line);padding:12px 0}
